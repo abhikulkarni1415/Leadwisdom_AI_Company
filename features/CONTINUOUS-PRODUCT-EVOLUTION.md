@@ -1,0 +1,6 @@
+# Continuous Product Evolution and Change Management
+Product development does not end at initial release. Accept future user requirements even after production launch; assess each request, update the approved backlog, and ship controlled versioned upgrades without unnecessary full rewrites.
+Change lifecycle: capture idea → clarify expected outcome → trace affected modules/agents/API/data → estimate cost and risk → architecture/security review → owner approval → feature branch/worktree → implementation → automated tests → independent review → release notes → staged rollout → monitoring and rollback.
+Agent count is not capped at 28: propose new roles only when existing skills cannot reasonably cover the work; assign a new immutable technical ID, scoped permissions, review policy and role file. Keep prior agent history intact when names/designations change.
+Require source repository and authorized access for actual code modifications; a blueprint alone does not update a running application.
+Every release updates README, architecture decisions, user guide, developer guide, changelog and acceptance evidence. Backward-compatible migrations preferred; destructive changes require backup and explicit approval.

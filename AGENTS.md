@@ -1,0 +1,3 @@
+# AgentForge coding instructions
+Read START-HERE.md and MASTER-PROMPT.md for initial Phase 0 only. For subsequent tasks consult docs/REQUIREMENT-TRACEABILITY.md and only relevant specifications.
+Follow policies/TOKEN-EFFICIENCY.md and docs/DEVELOPMENT-EXECUTION.md for every task. Minimize context and total tokens without sacrificing completeness, security or tests. Use deterministic tools first; select the lowest adequate supported reasoning tier, escalate on evidence. Never invent usage or completion. Keep compact checkpoints and independent review evidence. Do not modify existing repositories, install software, spend money, deploy or begin implementation before explicit approval.

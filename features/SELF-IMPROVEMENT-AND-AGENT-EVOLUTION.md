@@ -1,0 +1,10 @@
+# AI Workforce Intelligence & Evolution Engine
+Goal: ongoing evaluation, agent portfolio, prompt optimization, technology discovery, and controlled creation of new specialist roles. This is software orchestration and evaluated changes—not autonomous retraining of base-model weights.
+Cadence (configurable, scheduled only when service is running): daily failure review, weekly improvement candidates, monthly skills/quality trends, quarterly and annual performance reports. Background tasks require scheduler, compute, model/API budget and audit logging.
+Portfolio per immutable agent ID: task complexity, successful delivery, defect escapes, review rework, test reliability, latency, actual costs, security issues, skill development, prompt version history, improvement evidence and peer-review notes. Scores normalized for task difficulty; no fabricated metrics.
+Prompt loop: collect sanitized failure evidence → identify root cause → draft change → version in Git → run benchmark/golden tasks and regression/safety tests → compare against baseline → independent review → owner approval → limited rollout → monitor → rollback on regression. Never silently rewrite production prompts.
+Technology watch: monitor authorized sources for new agents, frameworks, models, engineering practices; assess licensing, security, compatibility, cost and value. Propose whether to upskill existing role or create a new role with stable immutable ID. New role activation requires explicit human approval, scoped permissions and a tested adapter.
+Model/provider integration must respect terms and rate limits. Self-review never substitutes for independent approval.
+Acceptance: reproduce portfolio from audit records, run a simulated prompt A/B benchmark, demonstrate failed candidate rejected, demonstrate role proposal without auto-activation, rollback a prompt revision, and verify scheduler can be disabled.
+
+V2: background work has separate budget, bounded scheduling, deduplicated evidence and deterministic aggregation first. Compare token efficiency per verified task in prompt benchmarks; reject quality regressions regardless of savings.
